@@ -205,6 +205,8 @@ html, body, #root {
   transition: background-color 250ms var(--ease), color 250ms var(--ease);
 }
 
+html, body { overflow-x: hidden; max-width: 100%; }
+
 body { background-image: var(--backdrop); background-attachment: fixed; }
 
 h1, h2, h3, h4, h5, h6 {
@@ -370,8 +372,8 @@ input, textarea, select { font-family: inherit; color: var(--text); }
 }
 
 .auth-card {
-  width: 440px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 440px;
   background: var(--surface-glass);
   border: 1px solid var(--border2);
   border-radius: var(--radius-lg);
@@ -1256,7 +1258,8 @@ tbody tr:hover td { background: var(--bg3); }
   .nav-item { justify-content: center; padding: 10px; }
   .page-header { padding: 24px 20px 0; }
   .page-body { padding: 0 20px 28px; }
-  .auth-card { padding: 36px 28px; }
+  .auth-page { padding: 16px; }
+  .auth-card { padding: 32px 24px; }
   .auth-graphic .float-card { display: none; }
 }
 @media (max-width: 480px) {
@@ -1264,6 +1267,17 @@ tbody tr:hover td { background: var(--bg3); }
   .stat-value { font-size: 28px; }
   .page-title { font-size: 24px; }
   .modal { padding: 22px; }
+  .auth-page { padding: 12px; }
+  .auth-card { padding: 28px 20px; border-radius: var(--radius); }
+  .auth-logo { margin-bottom: 24px; }
+  .auth-title { font-size: 22px; }
+  .auth-subtitle { margin-bottom: 22px; }
+  .demo-cred-row {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+  .demo-cred-email,
+  .demo-cred-pwd { font-size: 11px; }
 }
 
 /* ============================================================
